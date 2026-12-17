@@ -1,7 +1,7 @@
 {
   "enabledPlugins": {
     "graphify@graphify": true,
-    "ponytail@ponytail": true,
+    "ponytail@ponytail": false,
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
     "gstack@gstack": true,
     "ecc@ecc": true,
@@ -11,7 +11,7 @@
     "agent-sdk-dev@claude-code-plugins": true,
     "code-review@claude-code-plugins": true,
     "commit-commands@claude-code-plugins": true,
-    "explanatory-output-style@claude-code-plugins": true,
+    "explanatory-output-style@claude-code-plugins": false,
     "feature-dev@claude-code-plugins": true,
     "frontend-design@claude-code-plugins": true,
     "hookify@claude-code-plugins": true,
@@ -76,5 +76,8 @@
         "repo": "anthropics/claude-code"
       }
     }
+  },
+  "env": {
+    "ECC_HOOK_PROFILE": "minimal"
   }
 }
