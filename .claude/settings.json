@@ -1,0 +1,41 @@
+{
+  "enabledPlugins": {
+    "graphify@graphify": true,
+    "ponytail@ponytail": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "gstack@gstack": true,
+    "ecc@ecc": true
+  },
+  "extraKnownMarketplaces": {
+    "graphify": {
+      "source": {
+        "source": "directory",
+        "path": "./graphify"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "directory",
+        "path": "./ponytail"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "directory",
+        "path": "./ui-ux-pro-max-skill"
+      }
+    },
+    "gstack": {
+      "source": {
+        "source": "directory",
+        "path": "./gstack"
+      }
+    },
+    "ecc": {
+      "source": {
+        "source": "directory",
+        "path": "./ECC"
+      }
+    }
+  }
+}
